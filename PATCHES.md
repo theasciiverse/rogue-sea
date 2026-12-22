@@ -69,3 +69,9 @@ and background colour from a palette.
   PATCHES.md, the licences of rotty and QuickJS-ng).
 - `asciiverse/record-preview.sh`: the 100x30 catalog preview, with hub's
   castrec.py.
+- Windows ARM64 (aarch64-pc-windows-gnu) since v20260729-av.3: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in v20260729-av.3 are carried over unchanged from v20260729-av.2 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
